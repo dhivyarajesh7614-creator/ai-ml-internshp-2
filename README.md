@@ -1,6 +1,6 @@
 AI-ML INTERNSHIP 2
 
-Project 2:Titanic Survival Prediction.
+Project 2: Titanic Survival Prediction.
 
 Dataset Source: https://www.kaggle.com/c/titanic
 
